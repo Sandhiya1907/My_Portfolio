@@ -1,0 +1,569 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sandhiya A | ECE & VLSI Portfolio</title>
+  <meta name="description" content="Portfolio of Sandhiya A, Electronics and Communication Engineering student interested in VLSI, RTL Design and Verification.">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    :root {
+      --bg: #090812;
+      --card: #151321;
+      --purple: #a78bfa;
+      --bright: #c4b5fd;
+      --white: #f8f7ff;
+      --muted: #b7b3c8;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: var(--bg);
+      color: var(--white);
+      line-height: 1.7;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(9, 8, 18, .94);
+      border-bottom: 1px solid #29243b;
+      padding: 17px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .logo {
+      font-size: 23px;
+      font-weight: bold;
+      color: var(--purple);
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 19px;
+    }
+
+    nav a {
+      font-size: 14px;
+      color: var(--muted);
+      transition: .3s;
+    }
+
+    nav a:hover {
+      color: var(--purple);
+    }
+
+    section {
+      padding: 75px 9%;
+      scroll-margin-top: 75px;
+    }
+
+    .hero {
+      min-height: 88vh;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 50px;
+    }
+
+    .hero-content {
+      max-width: 650px;
+    }
+
+    .tag {
+      color: var(--purple);
+      letter-spacing: 2px;
+      font-size: 13px;
+      font-weight: bold;
+    }
+
+    h1 {
+      font-size: clamp(38px, 6vw, 65px);
+      line-height: 1.2;
+      margin: 15px 0;
+    }
+
+    h1 span, h2 span {
+      color: var(--purple);
+    }
+
+    .hero p, .about p {
+      color: var(--muted);
+      margin: 15px 0;
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-top: 28px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 11px 22px;
+      border: 1px solid var(--purple);
+      border-radius: 7px;
+      color: var(--white);
+      transition: .3s;
+    }
+
+    .btn.primary {
+      background: var(--purple);
+      color: #171124;
+      font-weight: bold;
+    }
+
+    .btn:hover {
+      background: var(--bright);
+      color: #171124;
+      transform: translateY(-3px);
+    }
+
+    .profile {
+      width: 290px;
+      height: 290px;
+      flex-shrink: 0;
+      border-radius: 50%;
+      background: #ffffff;
+      border: 6px solid var(--purple);
+      box-shadow: 0 0 45px rgba(167, 139, 250, .25);
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .profile img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center bottom;
+    }
+
+    .section-title {
+      font-size: 32px;
+      margin-bottom: 30px;
+    }
+
+    .about-box, .card {
+      background: var(--card);
+      border: 1px solid #29243b;
+      border-radius: 13px;
+      padding: 25px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+
+    .card h3 {
+      color: var(--purple);
+      margin-bottom: 10px;
+    }
+
+    .card p, .card li {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .card ul {
+      padding-left: 19px;
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .skill {
+      background: #211b35;
+      border: 1px solid #55417d;
+      padding: 9px 16px;
+      border-radius: 25px;
+      color: var(--bright);
+      font-size: 14px;
+    }
+
+    .card-link {
+      display: inline-block;
+      margin-top: 15px;
+      color: var(--bright);
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    .card-link:hover {
+      text-decoration: underline;
+    }
+
+    .contact-card {
+      text-align: center;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      border-top: 1px solid #29243b;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    @media (max-width: 750px) {
+      header {
+        justify-content: center;
+      }
+
+      nav {
+        justify-content: center;
+        gap: 12px;
+      }
+
+      .hero {
+        flex-direction: column-reverse;
+        justify-content: center;
+        text-align: center;
+        padding-top: 55px;
+      }
+
+      .hero-buttons {
+        justify-content: center;
+      }
+
+      .profile {
+        width: 220px;
+        height: 220px;
+      }
+
+      section {
+        padding: 55px 7%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">Sandhiya.</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#internships">Internships</a>
+    <a href="#certifications">Certifications</a>
+    <a href="#achievements">Achievements</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HOME -->
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="tag">HELLO, WELCOME TO MY PORTFOLIO</div>
+    <h1>I'm <span>Sandhiya A</span></h1>
+    <h2>ECE Student | Aspiring VLSI Engineer</h2>
+    <p>
+      Passionate about VLSI design, RTL development, functional verification
+      and FPGA technologies. I enjoy learning emerging technologies and
+      building practical solutions through engineering.
+    </p>
+    <div class="hero-buttons">
+      <a class="btn primary" href="#projects">Explore My Projects</a>
+      <a class="btn" href="#contact">Contact Me</a>
+    </div>
+  </div>
+
+  <div class="profile">
+    <!-- Keep your photo inside the assets folder -->
+    <img src="assets/sandhiya.webp" alt="Sandhiya A">
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <h2 class="section-title">About <span>Me</span></h2>
+  <div class="about-box">
+    <p>
+      I am Sandhiya A, pursuing B.E. Electronics and Communication Engineering
+      at Sri Eshwar College of Engineering, Coimbatore (2024–2028).
+    </p>
+    <p>
+      My primary interests are VLSI Design, RTL Design, SystemVerilog,
+      Functional Verification and FPGA development. I have gained hands-on
+      exposure through technical internships, design exercises and project
+      development.
+    </p>
+    <p>
+      I aim to strengthen my technical knowledge and contribute to innovative
+      semiconductor and embedded-system solutions.
+    </p>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <h2 class="section-title">Technical <span>Skills</span></h2>
+
+  <h3 style="margin-bottom:15px;color:var(--bright)">VLSI & Hardware</h3>
+  <div class="skills">
+    <span class="skill">Verilog HDL</span>
+    <span class="skill">SystemVerilog</span>
+    <span class="skill">UVM Fundamentals</span>
+    <span class="skill">RTL Design</span>
+    <span class="skill">Digital Electronics</span>
+    <span class="skill">Analog Electronics</span>
+    <span class="skill">Semiconductor Devices</span>
+    <span class="skill">AMBA APB Basics</span>
+    <span class="skill">UART</span>
+    <span class="skill">I2C</span>
+    <span class="skill">SPI</span>
+  </div>
+
+  <h3 style="margin:25px 0 15px;color:var(--bright)">Tools & Programming</h3>
+  <div class="skills">
+    <span class="skill">Cadence Virtuoso</span>
+    <span class="skill">Synopsys</span>
+    <span class="skill">Vivado</span>
+    <span class="skill">MATLAB</span>
+    <span class="skill">EDA Playground</span>
+    <span class="skill">C Programming</span>
+    <span class="skill">Python</span>
+    <span class="skill">HTML</span>
+    <span class="skill">GitHub</span>
+    <span class="skill">ESP32</span>
+    <span class="skill">Arduino IDE</span>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <h2 class="section-title">My <span>Projects</span></h2>
+  <div class="grid">
+
+    <div class="card">
+      <h3>IoT-Based Smart Laundry Management System</h3>
+      <p>
+        Developed a smart laundry reservation and monitoring prototype
+        using ESP32, vibration sensor and servo-based locking mechanism.
+        Integrated Firebase and a web dashboard for machine activity
+        monitoring and reservation management.
+      </p>
+      <p><b>Technologies:</b> ESP32, Firebase, React, IoT, Sensors</p>
+    </div>
+
+    <div class="card">
+      <h3>NeuroGuard – Dementia Wandering Detection</h3>
+      <p>
+        Developed a computer-vision-based prototype to identify wandering
+        behaviour and estimate risk using movement patterns, person tracking
+        and face recognition features. Designed to support early alerts
+        and safer monitoring.
+      </p>
+      <p><b>Technologies:</b> YOLOv8, ByteTrack, YuNet, SFace, Random Forest</p>
+    </div>
+
+    <div class="card">
+      <h3>SystemVerilog & UVM Design Exercises</h3>
+      <p>
+        Practised RTL design and verification concepts through hands-on
+        exercises involving digital modules, testbenches and UVM fundamentals
+        during VLSI internship training.
+      </p>
+      <p><b>Technologies:</b> SystemVerilog, UVM, EDA Playground</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- INTERNSHIPS -->
+<section id="internships">
+  <h2 class="section-title">Internship <span>Experience</span></h2>
+  <div class="grid">
+
+    <div class="card">
+      <h3>Univision Systems and Solutions</h3>
+      <p><b>12-Day VLSI Design & Verification Internship</b></p>
+      <p>
+        Gained hands-on exposure to advanced SystemVerilog and UVM concepts,
+        RTL design exercises, verification practices and AMBA APB fundamentals.
+        Special thanks to mentor Saravanna Sir for his guidance.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>digri.ai</h3>
+      <p><b>MERN Stack Development with Cloud Computing</b></p>
+      <p>
+        Gained introductory practical exposure to web development concepts
+        and cloud computing through internship training.
+      </p>
+      <a class="card-link"
+         href="https://drive.google.com/file/d/1W6RugGCJ6IUq1b7y0oXHLOJ9FWx_sqjg/view?usp=sharing"
+         target="_blank">View Internship Certificate ↗</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications">
+  <h2 class="section-title">Certifications & <span>Courses</span></h2>
+  <div class="grid">
+
+    <div class="card">
+      <h3>Design Thinking: A Primer</h3>
+      <p>NPTEL – IIT Madras | 86% | Elite + Silver</p>
+    </div>
+
+    <div class="card">
+      <h3>C-Based VLSI Design</h3>
+      <p>NPTEL</p>
+      <a class="card-link"
+         href="https://drive.google.com/file/d/1fi4F6-heK6BEXZVzTZgu-7s0sK1HMxKf/view?usp=sharing"
+         target="_blank">View Certificate ↗</a>
+    </div>
+
+    <div class="card">
+      <h3>Fundamentals of Digital Design for VLSI Chip Design</h3>
+      <p>Coursera</p>
+      <!-- Add the certificate URL here when available -->
+    </div>
+
+    <div class="card">
+      <h3>Introduction to Networking</h3>
+      <p>Coursera</p>
+      <a class="card-link"
+         href="https://drive.google.com/file/d/1ebXzH7Pdb3In_UXcwCGtt8SFP7pVg9bL/view?usp=sharing"
+         target="_blank">View Certificate ↗</a>
+    </div>
+
+    <div class="card">
+      <h3>Introduction to Python and HTML</h3>
+      <p>SoloLearn</p>
+      <a class="card-link"
+         href="https://drive.google.com/drive/folders/1mvvA4k83G5OICYiD_d6iTSrLb6nX2uXc?usp=sharing"
+         target="_blank">View Certificates ↗</a>
+    </div>
+
+    <div class="card">
+      <h3>C Programming</h3>
+      <p>Udemy</p>
+      <a class="card-link"
+         href="https://drive.google.com/drive/folders/1mvvA4k83G5OICYiD_d6iTSrLb6nX2uXc?usp=sharing"
+         target="_blank">View Certificate ↗</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section id="achievements">
+  <h2 class="section-title">Achievements & <span>Participation</span></h2>
+  <div class="grid">
+
+    <div class="card">
+      <h3>3rd Prize – SkillRack Coding Competition</h3>
+      <p>Sri Eshwar College of Engineering</p>
+      <a class="card-link"
+         href="https://drive.google.com/file/d/17--ITM-ziJWeaEJPQflxEwtIJd61vGZZ/view?usp=sharing"
+         target="_blank">View Certificate ↗</a>
+    </div>
+
+    <div class="card">
+      <h3>RTL Design Hackathon</h3>
+      <p>Sree Sakthi Engineering College</p>
+      <a class="card-link"
+         href="https://lnkd.in/p/g3akj2cb"
+         target="_blank">View Certificate ↗</a>
+    </div>
+
+    <div class="card">
+      <h3>HACK THE HORIZON 2.0</h3>
+      <p>24-Hour Hackathon – VIT Chennai</p>
+      <a class="card-link"
+         href="https://drive.google.com/file/d/1dK4EBnDMWMG7mGDtIF9Luigxf6oWYSbq/view?usp=sharing"
+         target="_blank">View Certificate ↗</a>
+    </div>
+
+    <div class="card">
+      <h3>NPTEL Elite + Silver</h3>
+      <p>Design Thinking: A Primer – 86%</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- CODING PROFILE -->
+<section id="coding">
+  <h2 class="section-title">Coding <span>Profile</span></h2>
+  <div class="card">
+    <h3>SkillRack</h3>
+    <p>Explore my coding profile and problem-solving activity.</p>
+    <a class="card-link"
+       href="https://www.skillrack.com/faces/resume.xhtml?id=515326&key=9fe99ca200766f0f1ed2c4f3462ed5c39c234b4b1"
+       target="_blank">Visit SkillRack Profile ↗</a>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2 class="section-title">Get In <span>Touch</span></h2>
+  <div class="grid">
+
+    <div class="card contact-card">
+      <h3>Email</h3>
+      <p>sandhiya.a2024ece@sece.ac.in</p>
+      <a class="card-link"
+         href="mailto:sandhiya.a2024ece@sece.ac.in">Send Email ↗</a>
+    </div>
+
+    <div class="card contact-card">
+      <h3>LinkedIn</h3>
+      <p>Connect with me professionally.</p>
+      <a class="card-link"
+         href="https://www.linkedin.com/in/sandhiya-a-b60a92333/"
+         target="_blank">Visit LinkedIn ↗</a>
+    </div>
+
+    <div class="card contact-card">
+      <h3>GitHub</h3>
+      <p>Explore my repositories and projects.</p>
+      <a class="card-link"
+         href="https://github.com/Sandhiya1907"
+         target="_blank">Visit GitHub ↗</a>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Sandhiya A | Electronics & Communication Engineering</p>
+  <p>Designed with passion for VLSI and Technology.</p>
+</footer>
+
+</body>
+</html>
