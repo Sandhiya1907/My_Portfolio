@@ -4,8 +4,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sandhiya A - Electronics and Communication Engineering student passionate about VLSI, RTL Design, FPGA and Functional Verification.">
   <title>Sandhiya A | ECE & VLSI Portfolio</title>
-  <meta name="description" content="Portfolio of Sandhiya A, Electronics and Communication Engineering student interested in VLSI, RTL Design and Verification.">
 
   <style>
     * {
@@ -39,10 +39,10 @@
     header {
       position: sticky;
       top: 0;
-      z-index: 10;
-      background: rgba(9, 8, 18, .94);
+      z-index: 100;
+      background: rgba(9, 8, 18, .96);
       border-bottom: 1px solid #29243b;
-      padding: 17px 8%;
+      padding: 17px 7%;
       display: flex;
       justify-content: space-between;
       align-items: center;
@@ -59,7 +59,7 @@
     nav {
       display: flex;
       flex-wrap: wrap;
-      gap: 19px;
+      gap: 18px;
     }
 
     nav a {
@@ -74,7 +74,7 @@
 
     section {
       padding: 75px 9%;
-      scroll-margin-top: 75px;
+      scroll-margin-top: 80px;
     }
 
     .hero {
@@ -104,6 +104,10 @@
 
     h1 span, h2 span {
       color: var(--purple);
+    }
+
+    .hero h2 {
+      font-size: 23px;
     }
 
     .hero p, .about p {
@@ -170,6 +174,13 @@
       border: 1px solid #29243b;
       border-radius: 13px;
       padding: 25px;
+      transition: .3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      border-color: var(--purple);
+      box-shadow: 0 8px 25px rgba(167, 139, 250, .08);
     }
 
     .grid {
@@ -181,15 +192,13 @@
     .card h3 {
       color: var(--purple);
       margin-bottom: 10px;
+      font-size: 18px;
     }
 
-    .card p, .card li {
+    .card p {
       color: var(--muted);
       font-size: 14px;
-    }
-
-    .card ul {
-      padding-left: 19px;
+      margin: 7px 0;
     }
 
     .skills {
@@ -217,6 +226,7 @@
 
     .card-link:hover {
       text-decoration: underline;
+      color: white;
     }
 
     .contact-card {
@@ -276,6 +286,7 @@
     <a href="#internships">Internships</a>
     <a href="#certifications">Certifications</a>
     <a href="#achievements">Achievements</a>
+    <a href="#coding">Coding</a>
     <a href="#contact">Contact</a>
   </nav>
 </header>
@@ -291,6 +302,7 @@
       and FPGA technologies. I enjoy learning emerging technologies and
       building practical solutions through engineering.
     </p>
+
     <div class="hero-buttons">
       <a class="btn primary" href="#projects">Explore My Projects</a>
       <a class="btn" href="#contact">Contact Me</a>
@@ -298,7 +310,6 @@
   </div>
 
   <div class="profile">
-    <!-- Keep your photo inside the assets folder -->
     <img src="assets/sandhiya.webp" alt="Sandhiya A">
   </div>
 </section>
@@ -394,6 +405,9 @@
         during VLSI internship training.
       </p>
       <p><b>Technologies:</b> SystemVerilog, UVM, EDA Playground</p>
+      <a class="card-link"
+         href="https://drive.google.com/drive/folders/1bVzVU6R2e5Invok-0XqqbO8U-RJATOPv"
+         target="_blank">View Internship Work ↗</a>
     </div>
 
   </div>
@@ -412,6 +426,9 @@
         RTL design exercises, verification practices and AMBA APB fundamentals.
         Special thanks to mentor Saravanna Sir for his guidance.
       </p>
+      <a class="card-link"
+         href="https://drive.google.com/drive/folders/1bVzVU6R2e5Invok-0XqqbO8U-RJATOPv"
+         target="_blank">View Internship Certificates ↗</a>
     </div>
 
     <div class="card">
@@ -436,7 +453,18 @@
 
     <div class="card">
       <h3>Design Thinking: A Primer</h3>
-      <p>NPTEL – IIT Madras | 86% | Elite + Silver</p>
+      <p>NPTEL – IIT Madras | Elite + Silver</p>
+      <a class="card-link"
+         href="https://drive.google.com/file/d/12rY2muR5aWEvTRNluyvedXabxsEe2TnI/view"
+         target="_blank">View Certificate ↗</a>
+    </div>
+
+    <div class="card">
+      <h3>Fundamentals of Digital Design for VLSI Chip Design</h3>
+      <p>Coursera</p>
+      <a class="card-link"
+         href="https://drive.google.com/file/d/1dlX8IxHuYQiPa3MtOSKA_-mjKciEtlgt/view"
+         target="_blank">View Certificate ↗</a>
     </div>
 
     <div class="card">
@@ -448,12 +476,6 @@
     </div>
 
     <div class="card">
-      <h3>Fundamentals of Digital Design for VLSI Chip Design</h3>
-      <p>Coursera</p>
-      <!-- Add the certificate URL here when available -->
-    </div>
-
-    <div class="card">
       <h3>Introduction to Networking</h3>
       <p>Coursera</p>
       <a class="card-link"
@@ -462,18 +484,26 @@
     </div>
 
     <div class="card">
-      <h3>Introduction to Python and HTML</h3>
+      <h3>Introduction to Python</h3>
       <p>SoloLearn</p>
       <a class="card-link"
-         href="https://drive.google.com/drive/folders/1mvvA4k83G5OICYiD_d6iTSrLb6nX2uXc?usp=sharing"
-         target="_blank">View Certificates ↗</a>
+         href="https://drive.google.com/file/d/1h1JCAjIIHUTWlsnNhdum2Yy3AJwO3znT/view?usp=sharing"
+         target="_blank">View Certificate ↗</a>
     </div>
 
     <div class="card">
-      <h3>C Programming</h3>
+      <h3>Introduction to HTML</h3>
+      <p>SoloLearn</p>
+      <a class="card-link"
+         href="https://drive.google.com/file/d/1MXkwzoT-lSQsvRVZblIHQdo7neppQ7E2/view?usp=sharing"
+         target="_blank">View Certificate ↗</a>
+    </div>
+
+    <div class="card">
+      <h3>Data Structures Using C and C++</h3>
       <p>Udemy</p>
       <a class="card-link"
-         href="https://drive.google.com/drive/folders/1mvvA4k83G5OICYiD_d6iTSrLb6nX2uXc?usp=sharing"
+         href="https://drive.google.com/file/d/1NtnwrmduRY2XBWEA8dGIiJZl78bWsW8e/view?usp=sharing"
          target="_blank">View Certificate ↗</a>
     </div>
 
@@ -512,6 +542,9 @@
     <div class="card">
       <h3>NPTEL Elite + Silver</h3>
       <p>Design Thinking: A Primer – 86%</p>
+      <a class="card-link"
+         href="https://drive.google.com/file/d/12rY2muR5aWEvTRNluyvedXabxsEe2TnI/view"
+         target="_blank">View Certificate ↗</a>
     </div>
 
   </div>
@@ -520,12 +553,16 @@
 <!-- CODING PROFILE -->
 <section id="coding">
   <h2 class="section-title">Coding <span>Profile</span></h2>
-  <div class="card">
-    <h3>SkillRack</h3>
-    <p>Explore my coding profile and problem-solving activity.</p>
-    <a class="card-link"
-       href="https://www.skillrack.com/faces/resume.xhtml?id=515326&key=9fe99ca200766f0f1ed2c4f3462ed5c39c234b4b1"
-       target="_blank">Visit SkillRack Profile ↗</a>
+  <div class="grid">
+
+    <div class="card">
+      <h3>SkillRack</h3>
+      <p>Explore my coding profile and problem-solving activity.</p>
+      <a class="card-link"
+         href="https://www.skillrack.com/faces/resume.xhtml?id=515326&key=9fe99ca200766f0f1ed2c4f3462ed5c39c23f4b1"
+         target="_blank">Visit SkillRack Profile ↗</a>
+    </div>
+
   </div>
 </section>
 
